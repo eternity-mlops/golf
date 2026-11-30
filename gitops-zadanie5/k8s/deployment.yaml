@@ -67,9 +67,9 @@ spec:
             capabilities:
               drop: [ALL]
           volumeMounts:
-            - name: tmp
-              mountPath: /tmp
+           - name: llamafile-home
+             mountPath: /home/llamafile
       volumes:
-        - name: tmp
+        - name: llamafile-home
           emptyDir:
             sizeLimit: 64Mi
