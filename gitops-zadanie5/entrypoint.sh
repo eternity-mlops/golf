@@ -1,4 +1,5 @@
 #!/bin/sh
+exit 1
 set -eu
 
 exec /opt/llamafile/model.llamafile \
